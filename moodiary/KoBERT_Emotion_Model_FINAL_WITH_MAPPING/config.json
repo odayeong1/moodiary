@@ -1,0 +1,49 @@
+{
+  "architectures": [
+    "BertForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "classifier_dropout": null,
+  "dtype": "float32",
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "id2label": {
+    "0": "\ubd84\ub178",
+    "1": "\uae30\uc068",
+    "2": "\ubd88\uc548",
+    "3": "\ub2f9\ud669",
+    "4": "\uc2ac\ud514",
+    "5": "\uc0c1\ucc98"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "label2id": {
+    "\uae30\uc068": 1,
+    "\ub2f9\ud669": 3,
+    "\ubd84\ub178": 0,
+    "\ubd88\uc548": 2,
+    "\uc0c1\ucc98": 5,
+    "\uc2ac\ud514": 4
+  },
+  "layer_norm_eps": 1e-12,
+  "max_position_embeddings": 512,
+  "model_type": "bert",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "position_embedding_type": "absolute",
+  "post_processing_map": {
+    "\uae30\uc068": "\ud589\ubcf5",
+    "\ub2f9\ud669": "\ub180\ub78c",
+    "\ubd84\ub178": "\ubd84\ub178",
+    "\ubd88\uc548": "\ud798\ub4e6",
+    "\uc0c1\ucc98": "\uc2ac\ud514",
+    "\uc2ac\ud514": "\uc2ac\ud514"
+  },
+  "problem_type": "single_label_classification",
+  "transformers_version": "4.57.1",
+  "type_vocab_size": 2,
+  "use_cache": true,
+  "vocab_size": 8002
+}
